@@ -79,49 +79,49 @@ The global observability and telemetry integration market is estimated at **$25B
 
 
 
-- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
 
   **CNCF-graduated metrics collection and alerting toolkit**—scrapes instrumented jobs, stores time-series data, and pairs with OpenTelemetry Collector and Grafana for metrics pipelines. **Best for**: metrics collection and alerting as part of an observability stack.
 
 
 
-- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub_Stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
 
   **Rust-based observability pipeline** with VRL transforms and sinks to multiple backends. **Zerobus Ingest sink** (beta): writes log events into Unity Catalog Delta tables without a message bus or staging storage—transforms run before the sink, so you parse, filter, and reshape events with VRL and store only the fields you want. **OTLP source**: receives data from OpenTelemetry-instrumented apps, shapes records to match Delta table schema, sends to Zerobus Ingest. **Best for**: teams wanting a high-performance pipeline with programmable transforms and direct lakehouse ingestion.
 
 
 
-- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub_Stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
 
   **Plugin-driven server agent** for collecting, processing, aggregating, and writing metrics and events with 300+ input, processor, aggregator, and output plugins. **Best for**: lightweight host, container, and database telemetry collection with minimal configuration.
 
 
 
-- **[Logstash](https://github.com/elastic/logstash)** [![GitHub stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
+- **[Logstash](https://github.com/elastic/logstash)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
 
   **Server-side data processing pipeline** that ingests data from multiple sources simultaneously, transforms it, and sends it to Elasticsearch or other destinations. **Best for**: teams standardized on the Elastic Stack needing rich filter plugins.
 
 
 
-- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
 
   **Open-source AIOps alert management platform**—aggregates, deduplicates, and orchestrates the lifecycle of alerts from multiple monitoring tools. **Distinguishing capabilities**: declarative workflow engine for multi-step operational sequences; LLM integration to summarize event data and correlate technical logs for faster incident resolution. **Best for**: teams wanting open-source alert orchestration across heterogeneous monitoring tools.
 
 
 
-- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub_Stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
 
   **CNCF-graduated, lightweight telemetry processor and forwarder** for logs, metrics, and traces with ~100 plugins and low memory footprint. **Best for**: edge/Kubernetes log and metric collection and forwarding.
 
 
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
 
   **Vendor-neutral telemetry pipeline**—receivers, processors, and exporters for traces, metrics, and logs. **100+ receivers** covering databases, cloud services, and infrastructure. **OTLP native**: HTTP on port 4318, gRPC on 4317. **Maintenance caveat**: components marked ⚠️ are unmaintained—no active codeowners. **Best for**: teams building custom observability pipelines wanting open-source receivers and exporters with no vendor lock-in.
 
 
 
-- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
 
   **OpenTelemetry Collector distribution with built-in Prometheus pipelines**—supports OTLP, Prometheus, Pyroscope, and Loki telemetry collection in a single binary. **Best for**: teams running Grafana Stack + OpenTelemetry who want unified agent configuration.
 

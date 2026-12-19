@@ -1,6 +1,14 @@
-# Awesome-Observability-Integration-Hub
+![Awesome Observability Integration Hub Banner](assets/banner.svg)
 
-## Top Observability Integration Hub Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🔭 Awesome-Observability-Integration-Hub
+
+## 🌐 Top Observability Integration Hub Ecosystem
 
 
 
@@ -28,107 +36,94 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
 
-- [How to Contribute](#how-to-contribute)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 
-- [Disclaimer](#disclaimer)
+- [🤝 How to Contribute](#-how-to-contribute)
 
+- [⭐ Star History](#-star-history)
 
+- [☕ Support](#-support)
 
-## SaaS/Hosted Platforms
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-- **[Dynatrace Hub](https://www.dynatrace.com/hub/)**  
+## 📊 Sector Overview & Market Dynamics
 
-  **700+ ready-made apps and integrations** (and **900+ advanced integrations** per Dynatrace's open ecosystem page) . **Discover**: explore technologies supported by OneAgent plus open standards like OpenTelemetry, FluentD, and Prometheus . **Learn**: detail pages with documentation links, similar technologies, customer stories, and "Try in Playground" for many apps . **Activate**: one-click install or setup from your Dynatrace environment; guided onboarding journeys for Kubernetes and log ingestion . **Governance**: IAM user policies restrict installation by default—users without permissions can "Request install" with business justification . **Best for**: Dynatrace customers wanting a single entry point to discover, learn, and activate monitoring across their stack.
+The global observability and telemetry integration market is estimated at **$25B–$35B+ annually** (spanning APM, log management, and integration/pipeline tooling) and continues to grow at a double-digit CAGR as cloud-native and AI workloads multiply. The sector is **moderately fragmented** rather than winner-take-all: while hyperscale SaaS leaders (Datadog, Dynatrace, New Relic) command large enterprise footprints with curated marketplaces, open-source standards like OpenTelemetry and independent pipeline engines (Cribl, Vector, Fluent Bit) prevent vendor lock-in and enable multi-vendor routing.
 
 
 
-- **[Datadog Developer Hub](https://docs.datadoghq.com/)**  
+## ☁️ SaaS/Hosted Platforms
 
-  **Centralized resource for developers** to find components that extend Datadog—replacing resources previously spread across repositories and documentation . **Catalog**: Agent integrations (specify data the Agent ingests and where it sends it); Core integrations (Datadog-maintained for databases, cloud providers, messaging systems); Libraries (API/DogStatsD clients, APM/Continuous Profiler, serverless clients, CLI tools, UI wrappers); Sample apps . **Community**: learning resources on building integrations and how to join Developer Hub contributors . **Best for**: developers wanting to extend Datadog Agent or build custom integrations with official and community-contributed components.
+| Platform | Description & Best For | Starting Price | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Datadog Developer Hub](https://docs.datadoghq.com/)** | Centralized resource for Agent integrations, Core integrations, API/DogStatsD libraries, and sample apps. **Best for:** Developers extending Datadog Agent or building custom integrations. | **$15/host/month** (Infrastructure, annual) or **$18/host/month** (on-demand); APM starts at **$31+/host/month** | **Free forever:** Up to **5 hosts** with **1-day (24h)** metric retention; **14-day free trial** for full platform | **~$60B–$75B** market cap (~$4.28B TTM revenue) |
+| **[Dynatrace Hub](https://www.dynatrace.com/hub/)** | 700+ ready-made apps & integrations (900+ advanced) with OneAgent, OpenTelemetry, FluentD, and Prometheus support. **Best for:** Dynatrace customers wanting a single entry point to discover and activate monitoring. | **$0.01/hour/host** (Foundation & Discovery, ~$7/mo); **$0.04/hour/host** (Infrastructure); **$0.01/GiB-hour** (Full-Stack, 4 GiB min) | **15-day free trial** with full SaaS platform access on your own data; permanent **Dynatrace Playground** sandbox with sample data | **~$13.2B** market cap ($2.02B FY26 revenue) |
+| **[Grafana Marketplace](https://grafana.com/plugins)** | 300+ plugins (30+ partner-backed) with cryptographic signing and SLA guarantees. **Best for:** Teams extending Grafana with free or commercial data sources. | **$19/month** base (Pro plan) + usage (~$6.50/1k active series, ~$0.05/GB logs processed + $0.40/GB written) | **Free forever:** Up to **10,000 active metrics series**, **50 GB logs**, **50 GB traces/profiles**, **3 active users**, **14-day retention** | **$9B** valuation ($600M+ ARR) |
+| **[New Relic Instant Observability](https://newrelic.com/instant-observability)** | 799 open-source quickstarts (dashboards & alerts) with guided environment discovery. **Best for:** Teams wanting same-day instrumentation with prebuilt dashboards and alerts. | **$0.40/GB** (Original Data) or **$0.60/GB** (Data Plus) beyond free ingest; paid editions add per-user fees | **Free forever:** **100 GB/month** data ingest, **1 full-platform user**, unlimited basic users | **$6.5B** acquisition valuation (~$925M revenue at acquisition) |
+| **[Workato](https://www.workato.com/)** | Native OpenTelemetry tracing across API recipes, MCP tool calls, and AI agents. **Best for:** Enterprise teams wanting end-to-end visibility into integration latency and AI agent tool calls. | **$75/month** (Workato Pro self-service, scales by credit volume) | **Free forever:** One-time grant of **50,000 credits** in self-service sandbox (no credit card required) | **$5.7B** peak valuation (~$150M est. ARR) |
+| **[Zapier](https://zapier.com/)** | No-code integration platform connecting thousands of apps, plus Zapier MCP and SDK. **Best for:** Teams wanting no-code automation connecting observability signals to business tools. | **$19.99/month** (Professional, billed annually; $29.99/mo monthly) for **750 tasks/month** | **Free forever:** **100 tasks/month**, two-step Zaps only, 15-minute polling, single user | **$5B** valuation ($300M–$400M+ est. ARR) |
+| **[Cribl Stream](https://cribl.io/)** | Observability pipeline routing, filtering, and transforming telemetry across destinations to cut TCO. **Best for:** Organizations with sprawling log pipelines wanting central control and cost reduction. | **$0.27/GB** ingest (Standard Cloud Workers) or **$0.32/GB** (Enterprise Cloud Workers) + worker infra fee | **Free forever (Cribl.Cloud):** Up to **1 TB/day** data ingest, 1 worker group, 100 Edge nodes, 50 GB Cribl Lake storage | **$3.5B** valuation (~$390M est. ARR) |
+| **[Tray.io](https://tray.ai/)** | Low-code automation with log streaming to Datadog, Sentry, Redshift, New Relic, or Kibana. **Best for:** Enterprise customers wanting external log analysis and audit trails across workflows. | **$500/month** (Pro plan, includes $100 usage); **$2,000/month** (Team plan, includes $250 usage) | **Free forever:** **$0/month** with a **one-time $100 starter credit** and no time limit | **$600M+** valuation (~$70M–$71M est. ARR) |
 
 
 
-- **[New Relic Instant Observability](https://newrelic.com/instant-observability)**  
+## 🛠️ Open-Source GitHub Projects
 
-  **799 quickstarts**—packaged sets of instructions and building blocks (dashboards and alerts) for specific technologies . **Catalog is open source**: edit an existing quickstart or contribute a new one on GitHub . **Guided install**: discovers applications, infrastructure, and log sources running in your environment, recommends what to instrument, and automates setup . **Content varies**: some quickstarts include dashboards and alerts, others only one—NGINX quickstart includes one dashboard and no alerts . **Pitfall warning**: verify ingestion with NRQL before assuming alerts are configured; prebuilt dashboards are a starting point, not finished . **Best for**: New Relic customers wanting same-day instrumentation with prebuilt dashboards and alerts.
 
 
+- **[Prometheus](https://github.com/prometheus/prometheus)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/prometheus?style=social&color=white)](https://github.com/prometheus/prometheus/stargazers)  
 
-- **[Grafana Marketplace](https://grafana.com/plugins)**  
+  **CNCF-graduated metrics collection and alerting toolkit**—scrapes instrumented jobs, stores time-series data, and pairs with OpenTelemetry Collector and Grafana for metrics pipelines. **Best for**: metrics collection and alerting as part of an observability stack.
 
-  **GA October 2026**—extends the existing plugin catalog with a commercial path . **Catalog**: **300+ plugins** from Grafana Labs, partners, and the community . **Marketplace**: **30+ partner-backed plugins** for high-demand data sources—cloud cost (Kubecost), security (Rubrik, Cisco, Zscaler), storage (NetApp ONTAP, Dell PowerScale, VMware vSphere), collaboration (SharePoint, Citrix, Teams, Zoom), industrial (Helin Connect Data Hub) . **Guarantees**: every listing reviewed by Grafana Labs; plugins cryptographically signed and must encrypt sensitive data; partners contractually obligated to remediate critical vulnerabilities within **7 days** and high-severity within **30 days** . **Trial**: **14-day free trial** for any Grafana Cloud user . **Community plugins remain free**—Marketplace adds a path for developers who want to sell . **Best for**: teams wanting to extend Grafana with free or commercial data sources and apps backed by ongoing support.
 
 
+- **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
 
-- **[Workato](https://www.workato.com/)**  
+  **Rust-based observability pipeline** with VRL transforms and sinks to multiple backends. **Zerobus Ingest sink** (beta): writes log events into Unity Catalog Delta tables without a message bus or staging storage—transforms run before the sink, so you parse, filter, and reshape events with VRL and store only the fields you want. **OTLP source**: receives data from OpenTelemetry-instrumented apps, shapes records to match Delta table schema, sends to Zerobus Ingest. **Best for**: teams wanting a high-performance pipeline with programmable transforms and direct lakehouse ingestion.
 
-  **Native OpenTelemetry tracing** (GA for Enterprise plans and above)—every API call, recipe step, and AI tool call is recorded as a span with timing, status, and context, then sent to Datadog, Splunk, Dynatrace, or any OTLP/HTTP endpoint . **Coverage**: API recipes, recipe jobs and recipe functions, control flow (loops, conditions, error monitors), MCP server tool calls, decision models, and data tables . **Cross-recipe tracing**: recipe functions called by a process appear in the same trace; async calls link back to the caller . **Caller context**: send trace context in `X-Workato-Customer-Traceparent` header to join Workato spans to your application's own trace . **No performance impact** when enabling tracing; 100% of traces streamed (you configure sampling) . **Best for**: Workato Enterprise customers wanting end-to-end visibility into integration latency and AI agent tool calls.
 
 
+- **[Telegraf](https://github.com/influxdata/telegraf)** [![GitHub stars](https://img.shields.io/github/stars/influxdata/telegraf?style=social&color=white)](https://github.com/influxdata/telegraf/stargazers)  
 
-- **[Tray.io](https://tray.ai/)**  
+  **Plugin-driven server agent** for collecting, processing, aggregating, and writing metrics and events with 300+ input, processor, aggregator, and output plugins. **Best for**: lightweight host, container, and database telemetry collection with minimal configuration.
 
-  **Log streaming** to external endpoints—Datadog, Sentry, Redshift, New Relic, or Kibana—available on Team (add-on) and Enterprise packages . **Log event types**: workflow events (identifiers, step-level identifiers), audit events (user and system actions on workflows, users, authentications), and embedded-specific audit event types . **Cross-workflow analysis**: filter and visualize logs by connector name, step state (`retrying`), or event type (`failed`) to identify patterns across workflows rather than one at a time . **Setup**: open a support ticket; whitelist Tray's sending IPs; filter out the single verification message sent when a destination is first configured . **Best for**: Tray Enterprise customers wanting external log analysis and audit trails across workflows.
 
 
+- **[Logstash](https://github.com/elastic/logstash)** [![GitHub stars](https://img.shields.io/github/stars/elastic/logstash?style=social&color=white)](https://github.com/elastic/logstash/stargazers)  
 
-- **[Zapier](https://zapier.com/)**  
+  **Server-side data processing pipeline** that ingests data from multiple sources simultaneously, transforms it, and sends it to Elasticsearch or other destinations. **Best for**: teams standardized on the Elastic Stack needing rich filter plugins.
 
-  **Integration platform** connecting thousands of apps—including observability-adjacent tools like Microsoft Clarity (triggers on dashboard metric changes, updates sent every 6 hours via webhooks) . **AI agent access**: Zapier MCP lets Claude, ChatGPT, Gemini, or Cursor work with connected apps; Zapier SDK lets code use existing connections without managing API tokens . **Best for**: teams wanting no-code automation connecting observability signals to other business tools.
 
 
+- **[Keep](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
 
-- **[Cribl Stream](https://cribl.io/)**  
+  **Open-source AIOps alert management platform**—aggregates, deduplicates, and orchestrates the lifecycle of alerts from multiple monitoring tools. **Distinguishing capabilities**: declarative workflow engine for multi-step operational sequences; LLM integration to summarize event data and correlate technical logs for faster incident resolution. **Best for**: teams wanting open-source alert orchestration across heterogeneous monitoring tools.
 
-  **Observability pipeline** that routes, filters, and transforms data before it reaches destinations—demonstrated by replacing 100+ Logstash nodes across Azure and AWS VPCs . **One pipeline, right destinations**: route security-relevant logs to SIEM while sending app and performance logs to Elastic from the same pipeline, without extra agents or brittle transforms . **TCO reduction**: eliminating double-indexing (security and observability teams paying to index the same events), cutting cross-cloud egress by processing inside each VPC, storing full-fidelity data in low-cost blob storage for compliance . **Best for**: organizations with sprawling log pipelines wanting central control and cost reduction without renegotiating vendor contracts.
 
 
+- **[Fluent Bit](https://github.com/fluent/fluent-bit)** [![GitHub stars](https://img.shields.io/github/stars/fluent/fluent-bit?style=social&color=white)](https://github.com/fluent/fluent-bit/stargazers)  
 
-## Open-Source GitHub Projects
+  **CNCF-graduated, lightweight telemetry processor and forwarder** for logs, metrics, and traces with ~100 plugins and low memory footprint. **Best for**: edge/Kubernetes log and metric collection and forwarding.
 
 
 
-- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector-contrib)**  
+- **[OpenTelemetry Collector](https://github.com/open-telemetry/opentelemetry-collector-contrib)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-collector-contrib?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-collector-contrib/stargazers)  
 
-  **Vendor-neutral telemetry pipeline**—receivers, processors, and exporters for traces, metrics, and logs . **100+ receivers** covering databases (Oracle DB alpha, SQL Server beta, PostgreSQL beta, MongoDB beta, Redis beta), cloud (AWS Container Insights/ECS/Kinesis/Lambda/S3, Azure Event Hub/Monitor/Blob, Google Pub/Sub/Cloud Spanner), and infrastructure (Apache, HAProxy, Kafka, RabbitMQ, NTP, SSH, Windows Performance Counters) . **OTLP native**: HTTP on port 4318, gRPC on 4317—the standard wire protocol for OpenTelemetry SDKs . **Exporters**: OTLP (Jaeger, Tempo), Prometheus remote write (Mimir, Cortex, Thanos), Loki, OpenSearch, Kafka, File . **Maintenance caveat**: components marked ⚠️ are unmaintained—no active codeowners . **Best for**: teams building custom observability pipelines wanting open-source receivers and exporters with no vendor lock-in.
+  **Vendor-neutral telemetry pipeline**—receivers, processors, and exporters for traces, metrics, and logs. **100+ receivers** covering databases, cloud services, and infrastructure. **OTLP native**: HTTP on port 4318, gRPC on 4317. **Maintenance caveat**: components marked ⚠️ are unmaintained—no active codeowners. **Best for**: teams building custom observability pipelines wanting open-source receivers and exporters with no vendor lock-in.
 
 
 
-- **[Vector](https://github.com/vectordotdev/vector)**  
+- **[Grafana Alloy](https://github.com/grafana/alloy)** [![GitHub stars](https://img.shields.io/github/stars/grafana/alloy?style=social&color=white)](https://github.com/grafana/alloy/stargazers)  
 
-  **Rust-based observability pipeline** with VRL transforms and sinks to multiple backends . **Zerobus Ingest sink** (beta): writes log events into Unity Catalog Delta tables without a message bus or staging storage—transforms run before the sink, so you parse, filter, and reshape events with VRL and store only the fields you want . **Metrics and traces**: each gets its own sink of the same type after Vector turns them into log events . **OTLP source**: receives data from OpenTelemetry-instrumented apps, shapes records to match Delta table schema, sends to Zerobus Ingest . **Best for**: teams wanting a high-performance pipeline with programmable transforms and direct lakehouse ingestion.
-
-
-
-- **[Cribl Stream (open-source core)](https://github.com/criblio/cribl)**  
-
-  **Observability pipeline** demonstrating the architectural pattern of one stream serving multiple destinations . **Core capability**: replace sprawling Logstash fleets with a hybrid deployment, route security logs to SIEM and performance logs to Elastic from the same pipeline, process data inside each VPC to cut cross-cloud egress . **Best for**: organizations wanting central control over log routing and cost reduction.
-
-
-
-- **[Keep](https://github.com/keephq/keep)**  
-
-  **Open-source AIOps alert management platform**—aggregates, deduplicates, and orchestrates the lifecycle of alerts from multiple monitoring tools . **Multi-provider integration hub**: centralizes the flow of data between observability, ticketing, and communication tools . **Distinguishing capabilities**: declarative workflow engine for multi-step operational sequences; LLM integration to summarize event data and correlate technical logs for faster incident resolution . **Best for**: teams wanting open-source alert orchestration across heterogeneous monitoring tools.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Fluent Bit / Fluentd** — Open-source log processors and forwarders with plugin ecosystems; Fluent Bit is CNCF-graduated with ~100 plugins. **Best for**: log collection and forwarding as part of an observability pipeline.
-
-- **Prometheus** — CNCF-graduated metrics collection and alerting toolkit; pairs with OpenTelemetry Collector and Grafana for metrics pipelines. **Best for**: metrics collection as part of an observability stack.
-
-- **OpenTelemetry SDKs** — Vendor-neutral instrumentation libraries for traces, metrics, and logs across programming languages. **Best for**: instrumenting applications to emit OTLP data to any compatible backend.
+  **OpenTelemetry Collector distribution with built-in Prometheus pipelines**—supports OTLP, Prometheus, Pyroscope, and Loki telemetry collection in a single binary. **Best for**: teams running Grafana Stack + OpenTelemetry who want unified agent configuration.
 
 
 
@@ -136,7 +131,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -154,7 +149,21 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Observability-Integration-Hub&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Observability-Integration-Hub&type=date&legend=top-left)
+
+
+
+## ☕ Support
+
+Thank you for exploring **Awesome-Observability-Integration-Hub**! 🙏 If you found this curated list helpful, please consider **starring ⭐**, **forking 🍴**, and **sharing 📢** this repository with your team and community.
+
+If you'd like to support ongoing maintenance and curation, you can buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**! ☕
+
+
+
+## ⚠️ Disclaimer
 
 
 
